@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Hanzi.cool — Read Chinese faster</title>
+    <meta
+      name="description"
+      content="Hanzi.cool trains fast Mandarin character recognition with frequency, topic, and HSK paths—plus smart review—so you build a real reading foundation."
+    />
+    <link rel="stylesheet" href="assets/css/site.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="site-header__inner">
+        <a class="site-logo" href="index.html">hanzi.cool</a>
+        <nav class="site-nav" aria-label="Main">
+          <a href="index.html">Home</a>
+          <a href="support.html">Support</a>
+          <a href="privacy.html">Privacy</a>
+        </nav>
+      </div>
+    </header>
+
+    <main>
+      <section class="hero" aria-labelledby="hero-title">
+        <span class="hero__bg" aria-hidden="true">学</span>
+        <div class="hero__inner">
+          <p class="eyebrow">hanzi.cool</p>
+          <h1 id="hero-title">
+            Read Chinese<br />
+            <span class="accent">faster.</span>
+          </h1>
+          <p class="lead">
+            Hanzi.cool is built for focused character training: choose the session that matches your
+            goal, build recognition in short sessions, and revisit material before it starts to slip.
+          </p>
+        </div>
+      </section>
+
+      <div class="grid-3" role="presentation">
+        <div class="stat">
+          <div class="stat__value" style="color: var(--jade)">300</div>
+          <div class="stat__label">core chars</div>
+        </div>
+        <div class="stat">
+          <div class="stat__value" style="color: var(--gold)">~70%</div>
+          <div class="stat__label">text coverage</div>
+        </div>
+        <div class="stat">
+          <div class="stat__value" style="color: var(--oxblood)">2,400+</div>
+          <div class="stat__label">bundled</div>
+        </div>
+      </div>
+
+      <div class="panel panel--surface">
+        <h2>Why this works</h2>
+        <p>
+          Start with the most frequent characters, train recognition under repetition, and turn study
+          sessions into a habit with optional practice reminders after you sign in.
+        </p>
+      </div>
+
+      <section class="panel" style="margin-top: 2.5rem" aria-labelledby="method-heading">
+        <p class="eyebrow" style="margin-bottom: 0.5rem">The method in practice</p>
+        <h2 id="method-heading" style="font-size: 1.5rem; margin-bottom: 1rem">Learn the right characters first</h2>
+        <p style="margin-top: 0">
+          <strong>Pick the right session.</strong> Frequency, Topics, and HSK each serve a different
+          reason to study. The method works best when the path matches the goal.
+        </p>
+        <p>
+          <strong>Recognition before recall.</strong> Reading begins when you can spot characters
+          quickly. Recognition drills build pattern memory before output becomes the bottleneck.
+        </p>
+        <p style="margin-bottom: 0">
+          <strong>Review when due.</strong> Review stays short because it shows up when memory needs
+          reinforcement—not when a rigid calendar tells you to cram.
+        </p>
+      </section>
+
+      <h2 class="eyebrow" style="margin-top: 2.75rem; margin-bottom: 0">One method, multiple paths</h2>
+      <div class="paths">
+        <article class="path-card path-card--jade">
+          <span class="path-card__glyph" aria-hidden="true">频</span>
+          <p class="path-card__label">FREQUENCY</p>
+          <h3>Read broader, faster</h3>
+          <p>
+            Built around Jun Da’s frequency ordering. Learn the most common characters first so
+            reading coverage expands as quickly as possible.
+          </p>
+        </article>
+        <article class="path-card path-card--gold">
+          <span class="path-card__glyph" aria-hidden="true">题</span>
+          <p class="path-card__label">TOPICS</p>
+          <h3>Review by concept</h3>
+          <p>
+            Quick review around real-world categories—travel, food, shopping, family, and more—when
+            you want focused relevance instead of broad coverage.
+          </p>
+        </article>
+        <article class="path-card path-card--red">
+          <span class="path-card__glyph" aria-hidden="true">考</span>
+          <p class="path-card__label">HSK</p>
+          <h3>Study the official track</h3>
+          <p>
+            Follow the widely recognised Hanyu Shuiping Kaoshi (HSK) syllabus when your goal is the
+            standard proficiency benchmark.
+          </p>
+        </article>
+      </div>
+
+      <div class="cta-row">
+        <a class="btn btn--ghost" href="support.html">Help &amp; support</a>
+      </div>
+    </main>
+
+    <footer class="site-footer">
+      <p>
+        © <span id="y"></span> Hanzi.cool ·
+        <a href="privacy.html">Privacy Policy</a>
+        ·
+        <a href="support.html">Support</a>
+      </p>
+      <script>
+        document.getElementById("y").textContent = new Date().getFullYear();
+      </script>
+    </footer>
+  </body>
+</html>
